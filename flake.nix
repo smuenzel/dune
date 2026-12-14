@@ -15,10 +15,10 @@
       flake = false;
     };
     oxcaml = {
-      url = "github:oxcaml/oxcaml/5.2.0minus-31";
+      url = "github:oxcaml/oxcaml/5.4.0-ox9";
     };
     oxcaml-opam-repository = {
-      url = "github:oxcaml/opam-repository/231c88c2e564fdca40e15e750aacad5fb0887435";
+      url = "github:oxcaml/opam-repository/5ff118a6d20fc726ca45ec51f8b2d72428c096dd";
       flake = false;
     };
     revdeps-dune = {
